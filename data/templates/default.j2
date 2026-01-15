@@ -1,0 +1,21 @@
+# Objective
+{{ objective }}
+
+# Audience
+{{ audience }}
+
+# Instructions
+{% for constraint in constraints %}
+- {{ constraint }}
+{% endfor %}
+
+# Tone Guidelines
+The tone should be **{{ tone }}**.
+
+{% if risk_level == 'High' %}
+> [!WARNING]
+> This is a high-risk task. Proceed with caution.
+{% endif %}
+
+# Output Format
+{{ output_format }}

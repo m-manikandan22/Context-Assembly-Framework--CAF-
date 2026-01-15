@@ -1,0 +1,62 @@
+[
+    {
+        "id": "q_objective",
+        "category": "Objective",
+        "question_text": "What is the primary objective of this instruction?",
+        "input_type": "text",
+        "required": true
+    },
+    {
+        "id": "q_audience",
+        "category": "Audience",
+        "question_text": "Who is the target audience?",
+        "input_type": "text",
+        "required": true
+    },
+    {
+        "id": "q_tone",
+        "category": "Tone",
+        "question_text": "What is the desired tone?",
+        "input_type": "select",
+        "options": [
+            "Formal",
+            "Casual",
+            "Technical",
+            "Persuasive",
+            "Neutral"
+        ],
+        "required": true
+    },
+    {
+        "id": "q_risk",
+        "category": "Risk Level",
+        "question_text": "What is the risk level associated with this task?",
+        "input_type": "select",
+        "options": [
+            "Low",
+            "Medium",
+            "High"
+        ],
+        "required": true
+    },
+    {
+        "id": "q_constraints",
+        "category": "Constraints",
+        "question_text": "Are there any specific constraints?",
+        "input_type": "multiselect",
+        "options": [
+            "No External Tools",
+            "Under 100 words",
+            "step-by-step",
+            "Bullet points only"
+        ],
+        "required": false
+    },
+    {
+        "id": "q_format",
+        "category": "Output Format",
+        "question_text": "What is the required output format?",
+        "input_type": "text",
+        "required": false
+    }
+]
